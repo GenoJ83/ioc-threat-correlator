@@ -1,0 +1,9 @@
+{
+  "feed_name": "Example Defensive Lab Feed",
+  "indicators": [
+    {"type": "ipv4", "value": "198.51.100.99", "severity": "CRITICAL", "campaign": "Botnet-Scanner-A"},
+    {"type": "domains", "value": "beacon.malicious.example", "severity": "HIGH", "campaign": "DNS-C2-Lab"},
+    {"type": "sha256", "value": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855", "severity": "HIGH", "campaign": "Dropper-Hash-Lab"},
+    {"type": "cves", "value": "CVE-2024-3094", "severity": "CRITICAL", "campaign": "SupplyChain-Watch"}
+  ]
+}
